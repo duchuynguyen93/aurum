@@ -4,7 +4,7 @@ A local music player for desktop, written in Rust with [GPUI](https://www.gpui.r
 [gpui-kit](https://github.com/longbridge/gpui-kit)). Windows is the main target; development
 happens on macOS.
 
-**Status: M3 in progress** (Windows integration). M2 is done: it scans local folders into SQLite, browses albums / artists / tracks with cover art and search, plays FLAC, MP3, AAC/ALAC, Vorbis, WAV and AIFF gaplessly with ReplayGain. Also: media keys / Windows SMTC, folder watching, and cover art from sidecar files (`cover`, `folder`, `front`, `album` as jpg/png/webp) when a track has none embedded. Verified by hand on macOS; Windows builds and passes tests in CI but has not been run by a person yet.
+**Status: [v0.1.0](https://github.com/duchuynguyen93/aurum/releases/tag/v0.1.0) is released**, with milestones M0 to M3 done. It scans local folders into SQLite, browses albums / artists / tracks with cover art and search, plays FLAC, MP3, AAC/ALAC, Vorbis, WAV and AIFF gaplessly with ReplayGain. Also: media keys / Windows SMTC, folder watching, and cover art from sidecar files (`cover`, `folder`, `front`, `album` as jpg/png/webp) when a track has none embedded. Verified by hand on macOS. The Windows build is compiled and tested in CI, but nobody has run it on a real Windows PC yet, so treat it as untested there.
 
 **[User guide](docs/USER_GUIDE.md)**
 
